@@ -52,5 +52,23 @@
         "categoria": "unisex",
         "imagen": "img/nuevo2.jpg",
         "oferta": false
+    },
+    {
+        "id": 7,
+        "nombre": "Cedro Nocturno",
+        "descripcion": "Fragancia amaderada con notas de cedro y pimienta negra. Presentación de 100 ml.",
+        "precio": 48000,
+        "categoria": "hombre",
+        "imagen": "img/perfume-hombre4.jpg",
+        "oferta": false
+    },
+    {
+        "id": 8,
+        "nombre": "Brisa de Bergamota",
+        "descripcion": "Fragancia fresca con notas de bergamota y vetiver. Presentación de 100 ml.",
+        "precio": 41500,
+        "categoria": "hombre",
+        "imagen": "img/nuevo3.jpg",
+        "oferta": true
     }
 ]
