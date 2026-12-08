@@ -24,6 +24,7 @@ if (formularioRegistro) {
 
         const usuarioComoTexto = JSON.stringify(usuario);
         
+        sessionStorage.removeItem("carrito");
         sessionStorage.setItem("usuarioLogueado", usuarioComoTexto);
         sessionStorage.setItem("sesionIniciada", "true");
         window.location.href = "../index.html";

@@ -9,8 +9,8 @@ if (formularioLogin) {
         const usuarioComoTexto = JSON.stringify(usuario);
 
         sessionStorage.setItem("usuarioLogueado", usuarioComoTexto);
-
         sessionStorage.setItem("sesionIniciada", "true");
+        sessionStorage.removeItem("carrito");
 
         window.location.href = "../index.html";
     });
@@ -24,6 +24,7 @@ if (botonLogout) {
 
         sessionStorage.removeItem("usuarioLogueado");
         sessionStorage.removeItem("sesionIniciada");
+        sessionStorage.removeItem("carrito");
 
         window.location.href = botonLogout.getAttribute("href");
     });

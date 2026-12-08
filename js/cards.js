@@ -1,4 +1,3 @@
-
 function crearCard(producto, base) {
     let textoPrecio = "Precio a definir";
 

@@ -1,5 +1,5 @@
 function obtenerCarrito() {
-    const datosGuardados = localStorage.getItem("carrito");
+    const datosGuardados = sessionStorage.getItem("carrito");
 
     if(datosGuardados === null) {
         return [];
@@ -11,8 +11,8 @@ function obtenerCarrito() {
 
 function guardarCarrito(carrito) {
     const carritoComoTexto = JSON.stringify(carrito);
-    localStorage.setItem("carrito", carritoComoTexto);
-    /* carrito es la clave */
+    sessionStorage.setItem("carrito", carritoComoTexto);
+    actualizarContadorCarrito(carrito);
 }
 
 function agregarAlCarrito(producto, cantidad) {
@@ -41,3 +41,23 @@ function agregarAlCarrito(producto, cantidad) {
     }
     guardarCarrito(carrito);
 }
+
+function actualizarContadorCarrito(carrito) {
+    const contador = document.getElementById("contador-carrito");
+
+    if (!contador) {
+        return;
+    }
+
+    let unidades = 0;
+
+    carrito.forEach(function (producto) {
+        unidades += producto.cantidad;
+    });
+
+    contador.textContent = `(${unidades})`;
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+    actualizarContadorCarrito(obtenerCarrito());
+});

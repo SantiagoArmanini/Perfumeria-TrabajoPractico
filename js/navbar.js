@@ -14,9 +14,14 @@ function renderNavbar() {
     }
 
     let enlaces = "";
-    paginas.forEach(function(pagina) {
-        enlaces += `
-        <a href="${base}${pagina.ruta}">${pagina.titulo}</a>`;
+    paginas.forEach(function (pagina) {
+    let contenido = pagina.titulo;
+
+    if (pagina.ruta === "paginas/carrito.html") {
+        contenido += ' <span id="contador-carrito">(0)</span>';
+    }
+
+    enlaces += `<a href="${base}${pagina.ruta}">${contenido}</a>`;
     });
 
     const navbar = `
