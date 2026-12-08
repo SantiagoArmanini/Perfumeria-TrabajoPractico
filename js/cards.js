@@ -109,7 +109,11 @@ async function renderizarCards() {
                 });
 
                 botonAgregar.addEventListener("click", function () {
-                    agregarAlCarrito(producto, cantidad);
+                    const agregado = agregarAlCarrito(producto, cantidad);
+                    if(!agregado) {
+                        window.location.href = baseImagen + "paginas/login.html";
+                        return;
+                    }
 
                     mensaje.textContent =
                         "Agregado al carrito: " +

@@ -16,6 +16,9 @@ function guardarCarrito(carrito) {
 }
 
 function agregarAlCarrito(producto, cantidad) {
+    if(sessionStorage.getItem("sesionIniciada") !== "true") {
+        return false;
+    }
     const carrito = obtenerCarrito();
 
     let productoExistente = null;
@@ -40,6 +43,7 @@ function agregarAlCarrito(producto, cantidad) {
         });
     }
     guardarCarrito(carrito);
+    return true;
 }
 
 function actualizarContadorCarrito(carrito) {

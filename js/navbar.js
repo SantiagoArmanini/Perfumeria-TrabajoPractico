@@ -6,11 +6,13 @@ function renderNavbar() {
 
     const base = contenedor.dataset.base || "";
 
-    const sesion = sessionStorage.getItem("sesionIniciada");
+    const sesionActiva = sessionStorage.getItem("sesionIniciada") === "true";
+    const rutaLogin = base + "paginas/login.html";
 
-    if(sesion !== "true") {
-        window.location.href = base + "paginas/login.html";
-        return;
+    let enlaceUsuario = `<a href="${rutaLogin}">Ingresar</a>`;
+
+    if(sesionActiva) {
+        enlaceUsuario = `<a href="${rutaLogin}" id="btn-logout">Cerrar sesión</a>`;
     }
 
     let enlaces = "";
@@ -35,7 +37,7 @@ function renderNavbar() {
                 ${enlaces}
             </div>
             <div class="menu-usuario">
-                <a href="${base}paginas/login.html" id="btn-logout">Cerrar sesión</a>
+                ${enlaceUsuario}
             </div>
         </nav>
     `;

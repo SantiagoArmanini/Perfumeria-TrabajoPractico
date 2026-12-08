@@ -1,4 +1,8 @@
 function mostrarCarrito() {
+    if (sessionStorage.getItem("sesionIniciada") !== "true") {
+        window.location.replace("login.html");
+        return;
+    }
     const contenedor = document.getElementById("carrito-productos");
     const totalElemento = document.getElementById("carrito-total");
 
