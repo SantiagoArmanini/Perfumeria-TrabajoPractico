@@ -20,6 +20,10 @@ const paginas = [
         ruta: "paginas/ofertas.html"
     },
     {
+        titulo: "Miniaturas",
+        ruta: "paginas/miniaturas.html"
+    },
+    {
         titulo: "Carrito",
         ruta: "paginas/carrito.html"
     }

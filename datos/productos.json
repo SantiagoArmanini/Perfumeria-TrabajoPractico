@@ -70,5 +70,77 @@
         "categoria": "hombre",
         "imagen": "img/nuevo3.jpg",
         "oferta": true
+    },
+    {
+        "id": 9,
+        "nombre": "Jardín de Azahar",
+        "descripcion": "Fragancia floral con notas de azahar y mandarina. Presentación de 100 ml.",
+        "precio": 44000,
+        "categoria": "mujer",
+        "imagen": "img/categoria-mujer.jpg",
+        "oferta": false
+    },
+    {
+        "id": 10,
+        "nombre": "Vainilla Dorada",
+        "descripcion": "Fragancia cálida con notas de vainilla y flor de almendro. Presentación de 100 ml.",
+        "precio": 47500,
+        "categoria": "mujer",
+        "imagen": "img/destacado3.jpg",
+        "oferta": true
+    },
+    {
+        "id": 11,
+        "nombre": "Sándalo Claro",
+        "descripcion": "Fragancia amaderada con notas de sándalo y té blanco. Presentación de 100 ml.",
+        "precio": 43000,
+        "categoria": "unisex",
+        "imagen": "img/nuevo4.jpg",
+        "oferta": false
+    },
+    {
+        "id": 12,
+        "nombre": "Ámbar Mineral",
+        "descripcion": "Fragancia de ámbar y sal marina. Presentación de 100 ml.",
+        "precio": 49000,
+        "categoria": "unisex",
+        "imagen": "img/banner-ofertas.jpg",
+        "oferta": true
+    },
+    {
+        "id": 13,
+        "nombre": "Noche Intensa (15 ml)",
+        "descripcion": "Fragancia amaderada con notas de ámbar en formato de viaje.",
+        "precio": 12500,
+        "categoria": "miniaturas",
+        "imagen": "img/perfume-hombre1.jpg",
+        "oferta": false
+    },
+    {
+        "id": 14,
+        "nombre": "Luz Floral (15 ml)",
+        "descripcion": "Notas de jazmín y vainilla en formato de viaje.",
+        "precio": 12000,
+        "categoria": "miniaturas",
+        "imagen": "img/perfume-mujer1.jpg",
+        "oferta": false
+    },
+    {
+        "id": 15,
+        "nombre": "Esencia Libre (15 ml)",
+        "descripcion": "Bergamota y maderas suaves en formato de viaje.",
+        "precio": 11500,
+        "categoria": "miniaturas",
+        "imagen": "img/nuevo1.jpg",
+        "oferta": false
+    },
+    {
+        "id": 16,
+        "nombre": "Aura (15 ml)",
+        "descripcion": "Notas florales y almizcle en formato de viaje.",
+        "precio": 13000,
+        "categoria": "miniaturas",
+        "imagen": "img/nuevo2.jpg",
+        "oferta": true
     }
 ]
