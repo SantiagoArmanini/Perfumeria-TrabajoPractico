@@ -35,6 +35,17 @@
             </section>
             <section class="categorias">
                 <h2>Explorá nuestras fragancias</h2>
+                <div class="preferencia-categoria">
+                    <label for="categoria-favorita">Mi categoría favorita</label>
+                    <select id="categoria-favorita">
+                        <option value="">Sin preferencias</option>
+                        <option value="hombre">Hombre</option>
+                        <option value="mujer">Mujer</option>
+                        <option value="unisex">Unisex</option>
+                        <option value="ofertas">Ofertas</option>
+                        <option value="miniaturas">Miniaturas</option>
+                    </select>
+                </div>"
                 <div class="categorias-contenedor">
                     <article class="categoria-card">
                         <a href="./paginas/hombre.html">
@@ -136,52 +147,14 @@
                 </ul>
             </section>
         </main>
-        <footer class="footer">
-            <div class="footer-contenedor">
-                <div class="footer-columna">
-                    <h2>Perfumería</h2>
-                    <p>Tu fragancia, tu estilo.</p>
-                    <p>Envíos a todo el país</p>
-                </div>
-                <nav class="footer-columna" aria-label="Navegación del pie de página">
-                    <h2>Navegación</h2>
-                    <ul>
-                        <li>
-                            <a href="index.html">Inicio</a>
-                        </li>
-                        <li>
-                            <a href="./paginas/hombre.html">Hombre</a>
-                        </li>
-                        <li>
-                            <a href="./paginas/mujer.html">Mujer</a>
-                        </li>
-                        <li>
-                            <a href="./paginas/unisex.html">Unisex</a>
-                        </li>
-                        <li>
-                            <a href="./paginas/ofertas.html">Ofertas</a>
-                        </li>
-                        <li>
-                            <a href="./paginas/carrito.html">Carrito</a>
-                        </li>
-                    </ul>
-                </nav>
-                <div class="footer-columna">
-                    <h2>Información</h2>
-                    <p>Envíos a todo el país</p>
-                    <p>Medios de pago</p>
-                    <p>Atención al cliente</p>
-                </div>
-            </div>
-            <div class="footer-inferior">
-                <p>© 2026 Perfumería - Trabajo práctico desarrollo web</p>
-                <p> Santiago Armanini </p>
-            </div>
-        </footer>
+        <footer id="footer" class="footer" data-base="./"></footer>
+
         <script src="./js/navegacion.js"></script>
         <script src="./js/navbar.js"></script>
         <script src="./js/login.js"></script>
         <script src="./js/carrito.js"></script>
         <script src="./js/cards.js"></script>
+        <script src="./js/preferencias.js"></script>
+        <script src="./js/footer.js"></script>
     </body>
 </html>

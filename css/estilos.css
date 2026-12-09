@@ -281,6 +281,20 @@ header {
     font-size: 20px;
     text-align: center;
 }
+
+.preferencia-categoria {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.preferencia-categoria select {
+    font: inherit;
+    padding: 8px 12px;
+}
 .productos-destacados h2, .productos-nuevos h2 {
     font-size: 28px;
     margin-bottom: 30px;
